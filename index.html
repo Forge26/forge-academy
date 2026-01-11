@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nuera Forge - Home</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/home_footer.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        
+    </style>
+</head>
+
+<body>
+
+
+    <!-- Put Here -->
+    <!-- Navigation -->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                Nuera<span>Forge</span>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav id="navbar-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="support.html">Support</a>
+                <a href="faq.html">FAQ</a>
+                <a href="#">About</a>
+                <a href="#">Courses</a>
+                <a href="#">Events</a>
+                <a href="#">Gallery</a>
+                <a href="#" class="outline">Details</a>
+                <a href="#" class="filled">Apply Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero wrapper">
+            <span class="badge">Free & Modern Tech Education</span>
+            <h1>Build Real Skills in Python, HTML, CSS & JavaScript</h1>
+            <p>
+                Hands-on lessons, real-world projects, and friendly how-to guides—
+                all crafted to help you learn fast, learn smart, and have a little fun along the way.
+            </p>
+            <div class="hero-actions">
+                <button class="btn btn-primary">Start Learning Now</button>
+                <button class="btn btn-outline">Browse Free Resources</button>
+            </div>
+        </div>
+
+    <div class="container">
+    <section class="tutorial-section">
+      <h2 class="section-title">Programming Languages</h2>
+      <p class="section-description">Choose a language to start learning with our step-by-step tutorials, with plenty of examples to try.</p>
+      
+      <div class="languages-grid">
+        <div class="language-card">
+          <div class="language-icon">HTML</div>
+          <h3>HTML</h3>
+          <p>HyperText Markup Language - The standard language for creating web pages.</p>
+          <a href="#" class="learn-btn">Learn HTML</a>
+        </div>
+        
+        <div class="language-card">
+          <div class="language-icon">CSS</div>
+          <h3>CSS</h3>
+          <p>Cascading Style Sheets - For styling and formatting web pages.</p>
+          <a href="#" class="learn-btn">Learn CSS</a>
+        </div>
+        
+        <div class="language-card">
+          <div class="language-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>The programming language of the Web that adds interactivity.</p>
+          <a href="#" class="learn-btn">Learn JavaScript</a>
+        </div>
+        
+        <div class="language-card">
+          <div class="language-icon">Python</div>
+          <h3>Python</h3>
+          <p>A powerful and popular programming language, easy to learn.</p>
+          <a href="#" class="learn-btn">Learn Python</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HTML Try It Yourself -->
+    <section class="tutorial-section">
+      <h2 class="section-title">HTML Try It Yourself</h2>
+      <p class="section-description">Start with this simple HTML example. Click the button below to copy the code, then paste it into your own HTML file.</p>
+      
+      <div class="try-it-yourself">
+        <div class="try-it-header">
+          <h4>Example</h4>
+          <button class="copy-btn" onclick="copyCode('htmlCode')">Copy</button>
+        </div>
+        <div class="try-it-content">
+          <div class="code-example">
+            <button class="copy-btn" onclick="copyCode('htmlCode')">Copy</button>
+            <div id="htmlCode" class="code-text">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My First HTML Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Welcome to HTML&lt;/h1&gt;
+    &lt;p&gt;This is my first HTML document.&lt;/p&gt;
+    &lt;p&gt;HTML is the foundation of web development!&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="references-section">
+        <h3 class="section-title">HTML References</h3>
+        <p class="section-description">Commonly used HTML elements and attributes:</p>
+        
+        <div class="reference-grid">
+          <div class="reference-card">
+            <h5>&lt;html&gt;</h5>
+            <p>Root element of an HTML page</p>
+          </div>
+          <div class="reference-card">
+            <h5>&lt;head&gt;</h5>
+            <p>Contains metadata about the document</p>
+          </div>
+          <div class="reference-card">
+            <h5>&lt;body&gt;</h5>
+            <p>Defines the body of the document</p>
+          </div>
+          <div class="reference-card">
+            <h5>&lt;h1&gt; to &lt;h6&gt;</h5>
+            <p>Defines HTML headings</p>
+          </div>
+          <div class="reference-card">
+            <h5>&lt;p&gt;</h5>
+            <p>Defines a paragraph</p>
+          </div>
+          <div class="reference-card">
+            <h5>&lt;a&gt;</h5>
+            <p>Defines a hyperlink</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Try It Yourself -->
+    <section class="tutorial-section">
+      <h2 class="section-title">CSS Try It Yourself</h2>
+      <p class="section-description">Style the HTML document with CSS. Add this CSS code to your HTML page to make it look better.</p>
+      
+      <div class="try-it-yourself">
+        <div class="try-it-header">
+          <h4>Example</h4>
+          <button class="copy-btn" onclick="copyCode('cssCode')">Copy</button>
+        </div>
+        <div class="try-it-content">
+          <div class="code-example">
+            <button class="copy-btn" onclick="copyCode('cssCode')">Copy</button>
+            <div id="cssCode" class="code-text">body {
+    font-family: Arial, sans-serif;
+    background-color: var(--secondary);
+    margin: 20px;
+    max-width: 700px;
+}
+
+h1 {
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+p {
+    color: var(--navy-color);
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="references-section">
+        <h3 class="section-title">CSS References</h3>
+        <p class="section-description">Essential CSS properties for styling your web pages:</p>
+        
+        <div class="reference-grid">
+          <div class="reference-card">
+            <h5>color</h5>
+            <p>Specifies the text color</p>
+          </div>
+          <div class="reference-card">
+            <h5>font-size</h5>
+            <p>Sets the size of the text</p>
+          </div>
+          <div class="reference-card">
+            <h5>background-color</h5>
+            <p>Sets the background color</p>
+          </div>
+          <div class="reference-card">
+            <h5>margin</h5>
+            <p>Defines the space outside an element</p>
+          </div>
+          <div class="reference-card">
+            <h5>padding</h5>
+            <p>Defines the space inside an element</p>
+          </div>
+          <div class="reference-card">
+            <h5>width</h5>
+            <p>Sets the width of an element</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript Try It Yourself -->
+    <section class="tutorial-section">
+      <h2 class="section-title">JavaScript Try It Yourself</h2>
+      <p class="section-description">Add interactivity to your web page with JavaScript. Copy this code to add dynamic behavior.</p>
+      
+      <div class="try-it-yourself">
+        <div class="try-it-header">
+          <h4>Example</h4>
+          <button class="copy-btn" onclick="copyCode('jsCode')">Copy</button>
+        </div>
+        <div class="try-it-content">
+          <div class="code-example">
+            <button class="copy-btn" onclick="copyCode('jsCode')">Copy</button>
+            <div id="jsCode" class="code-text">// Change the heading's text content
+document.querySelector("h1").innerHTML = "Hello from JavaScript!";
+
+// Change the heading's color
+document.querySelector("h1").style.color = "var(--accent)";
+
+// Add a new paragraph to the page
+const newParagraph = document.createElement("p");
+newParagraph.textContent = "This paragraph was added by JavaScript!";
+document.body.appendChild(newParagraph);</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="references-section">
+        <h3 class="section-title">JavaScript References</h3>
+        <p class="section-description">Common JavaScript methods for interactive web pages:</p>
+        
+        <div class="reference-grid">
+          <div class="reference-card">
+            <h5>document.getElementById()</h5>
+            <p>Accesses an element by its ID</p>
+          </div>
+          <div class="reference-card">
+            <h5>document.querySelector()</h5>
+            <p>Accesses the first matching element</p>
+          </div>
+          <div class="reference-card">
+            <h5>element.innerHTML</h5>
+            <p>Gets or sets HTML content</p>
+          </div>
+          <div class="reference-card">
+            <h5>element.style</h5>
+            <p>Changes an element's CSS properties</p>
+          </div>
+          <div class="reference-card">
+            <h5>addEventListener()</h5>
+            <p>Attaches an event to an element</p>
+          </div>
+          <div class="reference-card">
+            <h5>document.createElement()</h5>
+            <p>Creates a new HTML element</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Python Try It Yourself -->
+    <section class="tutorial-section">
+      <h2 class="section-title">Python Try It Yourself</h2>
+      <p class="section-description">Start learning Python programming. Copy this code and run it in your Python environment.</p>
+      
+      <div class="try-it-yourself">
+        <div class="try-it-header">
+          <h4>Example</h4>
+          <button class="copy-btn" onclick="copyCode('pythonCode')">Copy</button>
+        </div>
+        <div class="try-it-content">
+          <div class="code-example">
+            <button class="copy-btn" onclick="copyCode('pythonCode')">Copy</button>
+            <div id="pythonCode" class="code-text"># Variables and data types
+name = "Python Learner"
+age = 25
+height = 5.8
+
+# Create a function
+def greet_user(user_name):
+    return f"Hello, {user_name}! Welcome to Python!"
+
+# Use the function
+personal_greeting = greet_user(name)
+print(personal_greeting)
+
+# Work with lists
+languages = ["Python", "HTML", "CSS", "JavaScript"]
+print("I'm learning:")
+for language in languages:
+    print(f"  - {language}")
+
+# Do a calculation
+result = (age * 2) + 10
+print(f"Age calculation result: {result}")</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="references-section">
+        <h3 class="section-title">Python References</h3>
+        <p class="section-description">Essential Python concepts and syntax:</p>
+        
+        <div class="reference-grid">
+          <div class="reference-card">
+            <h5>Variables</h5>
+            <p>Containers that store data values</p>
+          </div>
+          <div class="reference-card">
+            <h5>Lists</h5>
+            <p>Ordered collections of items</p>
+          </div>
+          <div class="reference-card">
+            <h5>Functions</h5>
+            <p>Reusable blocks of code</p>
+          </div>
+          <div class="reference-card">
+            <h5>for loops</h5>
+            <p>Repeat code a specific number of times</p>
+          </div>
+          <div class="reference-card">
+            <h5>If statements</h5>
+            <p>Conditional logic in code</p>
+          </div>
+          <div class="reference-card">
+            <h5>print()</h5>
+            <p>Output text to the console</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Top Tutorials</h4>
+          <ul>
+            <li><a href="#">HTML Tutorial</a></li>
+            <li><a href="#">CSS Tutorial</a></li>
+            <li><a href="#">JavaScript Tutorial</a></li>
+            <li><a href="#">Python Tutorial</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Top References</h4>
+          <ul>
+            <li><a href="#">HTML Reference</a></li>
+            <li><a href="#">CSS Reference</a></li>
+            <li><a href="#">JavaScript Reference</a></li>
+            <li><a href="#">Python Reference</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Examples</h4>
+          <ul>
+            <li><a href="#">HTML Examples</a></li>
+            <li><a href="#">CSS Examples</a></li>
+            <li><a href="#">JavaScript Examples</a></li>
+            <li><a href="#">Python Examples</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact & Support</h4>
+          <ul>
+            <li><a href="#">Get Certified</a></li>
+            <li><a href="#">Upgrade to Pro</a></li>
+            <li><a href="#">Report Error</a></li>
+            <li><a href="#">Forum</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2024 W3Schools. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Copy code function
+    function copyCode(elementId) {
+      const element = document.getElementById(elementId);
+      let textToCopy = element.textContent;
+      
+      // Check if we're copying HTML code from a div
+      if (textToCopy.includes('<')) {
+        textToCopy = element.textContent;
+      }
+      
+      // Create a temporary textarea element
+      const textarea = document.createElement('textarea');
+      textarea.value = textToCopy;
+      document.body.appendChild(textarea);
+      
+      // Select and copy the text
+      textarea.select();
+      document.execCommand('copy');
+      
+      // Remove the temporary element
+      document.body.removeChild(textarea);
+      
+      // Change button text temporarily to indicate success
+      const codeElement = element;
+      const parentElement = codeElement.parentElement;
+      const copyButton = parentElement.querySelector('.copy-btn');
+      
+      let originalText = copyButton.textContent;
+      copyButton.textContent = 'Copied!';
+      
+      setTimeout(() => {
+        copyButton.textContent = originalText;
+      }, 2000);
+    }
+  </script>
+
+    </main>
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navbar-links').classList.toggle('show');
+        }
+    </script>
+
+
+    <!-- Put Here -->
+</body>
+
+</html>

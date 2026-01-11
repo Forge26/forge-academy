@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title> Blog - Nuera Forge</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/blog.css"> 
+    
+  </head>
+  <body>
+
+    <!-- Navigation -->
+     <header>
+  <div class="navbar">
+    <div class="logo">
+      Nuera<span>Forge</span>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="support.html">Support</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#">About</a>
+      <a href="#">Courses</a>
+      <a href="#">Events</a>
+      <a href="#">Gallery</a>
+      <a href="#" class="outline">Details</a>
+      <a href="#" class="filled">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<!-- blog -->   
+<!-- Blog Banner -->
+<section class="blog-banner">
+  <h1>Nuera Forge Blog</h1>
+</section>
+
+<!-- Blog Content -->
+<div class="blog-container">
+  <div class="blog-posts">
+    <div class="blog-post">
+      <img src="images/post-1.png" alt="Post 1">
+      <div class="blog-post-content">
+        <h3>Learning Python in 2025</h3>
+        <p>Explore the most efficient ways to master Python programming in the modern era.</p>
+        <a href="#" class="read-more" data-index="0">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-post">
+      <img src="images/post-2.png" alt="Post 2">
+      <div class="blog-post-content">
+        <h3>Web Design Trends</h3>
+        <p>Discover the latest trends in web design that make websites stand out in 2025.</p>
+        <a href="#" class="read-more" data-index="0">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-post">
+      <img src="images/post-3.jpeg" alt="Post 3">
+      <div class="blog-post-content">
+        <h3>Business Growth Strategies</h3>
+        <p>Learn how technology-driven business strategies are transforming industries.</p>
+        <a href="#" class="read-more" data-index="0">Read More →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Search Blog</h3>
+    <input type="text" placeholder="Search...">
+    <h3>Categories</h3>
+    <ul>
+        <li><a href="#" class="category-link" data-category="Programming">Programming</a></li>
+        <li><a href="#" class="category-link" data-category="Web Design">Web Design</a></li>
+        <li><a href="#" class="category-link" data-category="Business">Business</a></li>
+        <li><a href="#" class="category-link" data-category="Tech Tips">Tech Tips</a></li>
+        <li><a href="#" class="category-link" data-category="All">All</a></li>
+    </ul>
+  </aside>
+</div>
+
+<script src="scripts/blog.js"></script>
+<!-- blog -->
+
+<script>
+  function toggleMenu(){
+    document.getElementById('navbar-links').classList.toggle('show');
+  }
+</script>
+
+    
+  </body>
+</html>

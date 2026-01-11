@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>FAQ - Frequently Asked Questions</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+    :root {
+      --primary: #4338ca;
+      --secondary: #06b6d4;
+      --accent: #f97316;
+      --background: #f9fafb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --input-border: #e5e7eb;
+      --shadow: rgba(2, 6, 23, 0.08);
+      --white: #FFFFFF;
+      --hover-bg: rgba(67,56,202,0.1);
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 2rem;
+    }
+
+    .faq-item {
+      background-color: var(--card);
+      border: 1px solid var(--input-border);
+      border-radius: 8px;
+      box-shadow: 0 2px 4px var(--shadow);
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      padding: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      background-color: var(--hover-bg);
+      transition: background-color 0.3s ease;
+    }
+
+    .faq-question:hover {
+      background-color: var(--primary);
+      color: var(--white);
+    }
+
+    .faq-answer {
+      padding: 1rem;
+      display: none;
+      border-top: 1px solid var(--input-border);
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0.5rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .faq-question {
+        font-size: 1rem;
+      }
+
+      .faq-answer {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+    
+  </head>
+  <body>
+
+    <!-- Navigation -->
+     <header>
+  <div class="navbar">
+    <div class="logo">
+      Nuera<span>Forge</span>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="support.html">Support</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#">About</a>
+      <a href="#">Courses</a>
+      <a href="#">Events</a>
+      <a href="#">Gallery</a>
+      <a href="#" class="outline">Details</a>
+      <a href="#" class="filled">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<!-- faq -->
+  <div class="container">
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq-item">
+      <div class="faq-question">What courses do you offer?</div>
+      <div class="faq-answer">We offer courses in web development, data science, cybersecurity, and mobile app development.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Are the classes online or in-person?</div>
+      <div class="faq-answer">All our classes are conducted online with live sessions and recorded materials.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Do I need prior experience?</div>
+      <div class="faq-answer">No prior experience is required. We have beginner-friendly tracks and mentorship support.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">How can I enroll?</div>
+      <div class="faq-answer">You can enroll directly through our website by filling out the registration form and selecting your course.</div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(item => {
+      item.addEventListener('click', () => {
+        const answer = item.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+
+<!-- faq -->
+
+<script>
+  function toggleMenu(){
+    document.getElementById('navbar-links').classList.toggle('show');
+  }
+</script>
+
+    
+  </body>
+</html>

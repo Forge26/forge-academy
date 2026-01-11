@@ -1,0 +1,135 @@
+a { text-decoration: none; color: var(--text); }
+/* Blog Banner */
+h1 {
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      margin-top: 2rem;
+    }
+
+/* Blog Content */
+.blog-container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px 30px;
+  gap: 30px;
+}
+.blog-posts {
+  flex: 3;
+  min-width: 300px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.blog-post {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.blog-post:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.blog-post img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.blog-post:hover img {
+  transform: scale(1.05);
+}
+.blog-post-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.blog-post-content h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+.blog-post-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  flex: 1;
+}
+.blog-post-content a {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--accent);
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.blog-post-content a:hover {
+  color: var(--primary);
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.sidebar h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+.sidebar input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.sidebar ul li {
+  margin-bottom: 12px;
+}
+.sidebar ul li a {
+  display: block;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.sidebar ul li a:hover {
+  background: var(--primary);
+  color: white;
+}
+
+
+/* Footer */
+footer {
+  padding: 40px 30px;
+  background: var(--primary);
+  color: white;
+  text-align: center;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blog-container {
+    flex-direction: column;
+  }
+  .blog-posts {
+    grid-template-columns: 1fr;
+  }
+  .blog-banner h1 {
+    font-size: 2rem;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title> Default Page Name </title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    
+  </head>
+  <body>
+
+    <!-- Navigation -->
+     <header>
+  <div class="navbar">
+    <div class="logo">
+      Nuera<span>Forge</span>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="navbar-links">
+      <a href="index.html">Home</a>
+      <a href="#">About</a>
+      <a href="#">Courses</a>
+      <a href="blog.html">Blog</a>
+      <a href="#">Events</a>
+      <a href="#">Gallery</a>
+      <a href="support.html">Support</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#" class="outline">Details</a>
+      <a href="#" class="filled">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  function toggleMenu(){
+    document.getElementById('navbar-links').classList.toggle('show');
+  }
+</script>
+
+    
+  </body>
+</html>
